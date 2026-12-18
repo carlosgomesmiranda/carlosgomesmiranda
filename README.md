@@ -2,7 +2,7 @@
 
 ### Analista em Desenvolvimento Java | Backend | Spring Boot
 
-Estudante de Ciências da Computação na UECE, com foco em desenvolvimento backend em Java e na construção de APIs REST seguras, documentadas e testadas. Minha experiência prévia em logística, processos e docência fortalece minha visão analítica, organização e capacidade de resolver problemas.
+Estudante de Licenciatura em Computação na UECE, com foco em desenvolvimento backend em Java e na construção de APIs REST seguras, documentadas e testadas. Minha experiência prévia em logística, processos e docência fortalece minha visão analítica, organização e capacidade de resolver problemas.
 
 - 🔭 Desenvolvendo projetos com **Java 21, Spring Boot 3, PostgreSQL, MySQL e Docker**
 - 🌱 Aprofundando conhecimentos em **Spring Security/JWT, JPA/Hibernate, testes automatizados e arquitetura em camadas**
@@ -67,7 +67,7 @@ Gerenciador de tarefas com API REST em Spring Boot 3 e cliente desktop em JavaFX
 
 ## 🎓 Formação acadêmica
 
-- **Ciências da Computação — UECE** (2025 – 2028, 4º período)
+- **Licenciatura em Computação — UECE** (2025 – 2028, 4º período)
 - **MBA em Logística Empresarial e Supply Chain — Centro Universitário Estácio do Ceará** (2015 – 2016)
 - **Tecnólogo em Processos Gerenciais — Centro Universitário Estácio do Ceará** (2012 – 2015)
 - **Licenciatura Integrada em Ciências, Matemática e Linguagens — UFC** (2012 – 2016)
